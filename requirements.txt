@@ -1,0 +1,18 @@
+# Core
+numpy>=1.24
+opencv-python-headless>=4.8
+pillow>=10.0
+python-dateutil>=2.8
+gradio>=4.40            # local test UI only
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9  # multipart uploads in FastAPI
+pillow-heif>=0.16       # HEIC photos from iPhones
+pytesseract>=0.3.10     # Python wrapper; needs the Tesseract program (see README)
+
+# Visual document classifier (CLIP). CPU is fine. Remove both lines and set USE_CLIP=0 to skip.
+torch>=2.1
+transformers>=4.40
+
+# Recommended, more accurate OCR (install separately, see README):
+#   pip install paddlepaddle paddleocr

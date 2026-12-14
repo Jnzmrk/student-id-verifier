@@ -1,0 +1,11 @@
+{
+  "_comment": "Per-school ID numbering rules. Used ONLY when a card has no academic year or expiry date. 'aliases' are matched (case-insensitive) against the text read from the card. 'prefix_digits' = leading digits of the ID number that give the entry year (25 -> 2025). 'max_years' = most years after entry that a card is still treated as plausibly current.",
+  "schools": [
+    {
+      "name": "New Era University",
+      "aliases": ["new era university"],
+      "id_year_prefix_digits": 2,
+      "max_years": 5
+    }
+  ]
+}
